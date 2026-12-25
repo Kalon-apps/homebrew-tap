@@ -13,13 +13,13 @@ All of them need a Mac with Apple Silicon.
 
 ## Install
 
-All four:
-
 ```sh
-brew install --cask kalon-apps/tap/kalon kalon-apps/tap/thyra kalon-apps/tap/theke kalon-apps/tap/galene
+brew tap kalon-apps/tap
+brew trust kalon-apps/tap
+brew install --cask kalon thyra theke galene
 ```
 
-Or only the ones you want, for example `brew install --cask kalon-apps/tap/thyra`.
+Or name only the ones you want.
 
 ## The first time
 
