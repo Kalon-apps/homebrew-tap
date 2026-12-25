@@ -32,8 +32,7 @@ make_one() {
     ditto "$work/$name/$app" "$stage/$(basename "$app")"
   done
   app="$work/$name/$1/Contents/Info.plist"
-  version=$(plutil -extract CFBundleShortVersionString raw "$app"); number=$(plutil -extract CFBundleVersion raw "$app")
-  case "$version" in *".$number") ;; *) version="$version.$number" ;; esac   # each build has a version of its own
+  version=$(plutil -extract CFBundleShortVersionString raw "$app")
   ln -s /Applications "$stage/Applications"
   cp "$here/scripts/first-opening.txt" "$stage/Open it the first time.txt"
   dmg="$here/dist/$name-$version-arm64.dmg"; rm -f "$here/dist/$name-"*-arm64.dmg

@@ -1,6 +1,6 @@
 cask "thyra" do
-  version "0.1.426"
-  sha256 "3b97d798e424388de695e47fca0376bf57bf42a2e48e70122735a38b0093cf5d"
+  version "0.0.1"
+  sha256 "5cc778b3b72843a7b4d8439c9898c18f17a8dc931ca220329011405d742764de"
 
   url "https://github.com/Kalon-apps/Thyra/releases/download/v#{version}/thyra-#{version}-arm64.dmg"
   name "Thyra"

@@ -1,6 +1,6 @@
 cask "kalon" do
-  version "0.0.3.251"
-  sha256 "65c524403ff3f3a9ab939259291f0005758634c5aaca8d35043dddc51f314340"
+  version "0.0.1"
+  sha256 "74dafb69245a8ae7612216e258d3c0de28c0f730199ade11bd72ef5dd153d7b7"
 
   url "https://github.com/Kalon-apps/Kalon/releases/download/v#{version}/kalon-#{version}-arm64.dmg"
   name "Kalon"
