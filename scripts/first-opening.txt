@@ -1,0 +1,5 @@
+1. Drag the app onto the Applications folder.
+2. Open it. macOS stops it the first time, because it is not registered with Apple.
+3. Open System Settings, Privacy & Security, scroll down and click "Open Anyway".
+
+You only do this once. After that it opens like every other app.
