@@ -1,6 +1,6 @@
 #!/bin/bash
 # Builds a program from its last commit, signs it, and puts it into a disk image.
-#   scripts/make-disk-images.sh kalon thyra theke galene
+#   scripts/make-disk-images.sh kalon thyra theke galene selis
 # The images and their checksums land in dist/. Nothing is uploaded.
 # Building happens in a new folder outside of the home folder, so no private path gets into the programs.
 set -euo pipefail
@@ -47,5 +47,6 @@ for p in "$@"; do case "$p" in
   thyra) make_one thyra Thyra "SIGN_IDENTITY=- scripts/bundle.sh" .build/Thyra.app ;;
   theke) make_one theke Theke scripts/bundle.sh .build/Theke.app ;;
   galene) make_one galene Galene "Scripts/package-app.sh release dev" dist/Galene.app ;;
-  *) echo "which one? kalon, thyra, theke or galene" >&2; exit 1 ;;
+  selis) make_one selis Selis "SIGN_IDENTITY=- scripts/bundle.sh" .build/Selis.app ;;
+  *) echo "which one? kalon, thyra, theke, galene or selis" >&2; exit 1 ;;
 esac; done

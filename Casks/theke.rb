@@ -1,6 +1,6 @@
 cask "theke" do
-  version "0.0.1"
-  sha256 "c8bb37befcd04ab283cbb07bc0fc875dddf073f94e413146e7202a4e1cfeedf5"
+  version "0.0.2"
+  sha256 "dc6dc494b63c48d73afc0714561a96f7acbee8e5edee1acdb3012824a2505629"
 
   url "https://github.com/Kalon-apps/Theke/releases/download/v#{version}/theke-#{version}-arm64.dmg"
   name "Theke"

@@ -1,6 +1,6 @@
 cask "galene" do
-  version "0.0.1"
-  sha256 "78397048aba7e9753de50e743c7348094a6547bbd14e9c93e08b58eeb2f764ee"
+  version "0.0.2"
+  sha256 "727c726a195a4352bd0c26f52cfde90f725203da41d338bb0dc1177f515a4ce8"
 
   url "https://github.com/Kalon-apps/Galene/releases/download/v#{version}/galene-#{version}-arm64.dmg"
   name "Galene"

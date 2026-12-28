@@ -1,6 +1,6 @@
 # Kalon apps for Homebrew
 
-Four small programs for the Mac that belong together. Each works alone.
+Five small programs for the Mac that belong together. Each works alone.
 
 | | | Needs |
 | --- | --- | --- |
@@ -8,6 +8,7 @@ Four small programs for the Mac that belong together. Each works alone.
 | [Thyra](https://github.com/Kalon-apps/Thyra) | the launcher | macOS 13 |
 | [Theke](https://github.com/Kalon-apps/Theke) | the file manager | macOS 14 |
 | [Galene](https://github.com/Kalon-apps/Galene) | the window manager | macOS 26 |
+| [Selis](https://github.com/Kalon-apps/Selis) | the PDF reader | macOS 14 |
 
 All of them need a Mac with Apple Silicon.
 
@@ -16,7 +17,7 @@ All of them need a Mac with Apple Silicon.
 ```sh
 brew tap kalon-apps/tap
 brew trust kalon-apps/tap
-brew install --cask kalon thyra theke galene
+brew install --cask kalon thyra theke galene selis
 ```
 
 Or name only the ones you want.
@@ -29,7 +30,7 @@ System Settings, Privacy & Security, scroll down and click **Open Anyway**.
 ## Update and remove
 
 ```sh
-brew upgrade --cask kalon thyra theke galene
+brew upgrade --cask kalon thyra theke galene selis
 brew uninstall --cask thyra
 brew uninstall --cask --zap thyra     # also removes its settings
 ```
